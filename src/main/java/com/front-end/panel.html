@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Dance Studio - Admin Panel</title>
+
+  <script src="config.js" defer></script>
+  <script src="script.js" defer></script>
+  <script src="main.js" defer></script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="firstContainer" class="container">
+  <h1 id="title">* Admin Panel *</h1>
+  <h2 id="subtitle">* RECHERCHER *</h2>
+
+  <div class="box">
+    <label class="firstName"> Entrez le prénom <input id="firstName" type="text" name="prenom" ></label>
+  </div>
+  <div class="box">
+    <label class="lastName">Entrez le nom <input id="lastName" type="text" name = "nom"></label>
+  </div>
+  <div class="box">
+    <label class="numberTelephone"> Entrez le numéro de tel <input id="telephone" type="tel" name="tel"></label>
+  </div>
+  <div class="box">
+    <label class="email">Entrez l' email <input id="email" type="email" name="email"></label>
+  </div>
+
+  <div class="box">
+    <button class="action" id="submit">Rechercher</button>
+  </div>
+  <div class="box">
+    <button class="action" id ="searchAll">Retourne tout les adherents</button>
+    <p id="catchErrorGet"></p>
+  </div>
+</div>
+
+<div id="results"></div>
+
+
+
+<div class="container">
+  <h1 id="title2">* Admin Panel *</h1>
+  <h2 id="subtitle2">* METTRE A JOUR *</h2>
+
+  <div class="box">
+    <label>Entrez l'ID</label><input id="idPut" type="number" name="id" >
+  </div>
+
+  <div class="box">
+    <label> Entrez le prénom <input id="firstNamePut" type="text" name="prenom" ></label>
+  </div>
+  <div class="box">
+    <label>Entrez le nom <input id="lastNamePut" type="text" name = "nom"></label>
+  </div>
+  <div class="box">
+    <label> Entrez le numéro de tel <input id="telephonePut" type="tel" name="tel"></label>
+  </div>
+  <div class="box">
+    <label>Entrez l' email <input id="emailPut" type="email" name="email"></label>
+  </div>
+  <div class="box">
+    <label> Entrez la date de fin d'abonnement <input id="datePut" type="date" name="date" placeholder="jj/mm/aaaa"> </label>
+  </div>
+  <div class="box">
+    <label> Entrez la date de naissance  <input id="datePutNaissance" type="date" name="date" placeholder="jj/mm/aaaa"> </label>
+  </div>
+  <div class="box">
+    <label>Entrez les creneaux <textarea id="creneauxPut"></textarea> </label>
+  </div>
+
+  <div class="box">
+    <button class="action" id="submitPut">Mettre à jour</button>
+    <p id="catchErrorPut"></p>
+  </div>
+</div>
+
+<div id="resultPut"></div>
+
+
+
+<div class="container">
+  <h1 id="title3">* Admin Panel *</h1>
+  <h2 id="subtitle3">* AJOUTER UN ADHERENT *</h2>
+
+  <div class="box">
+    <label> Entrez le prénom <input id="firstNamePost" type="text" name="prenom" required ></label>
+  </div>
+  <div class="box">
+    <label>Entrez le nom <input id="lastNamePost" type="text" name = "nom" required></label>
+  </div>
+  <div class="box">
+    <label> Entrez le numéro de tel <input id="telephonePost" type="tel" name="tel" required></label>
+  </div>
+  <div class="box">
+    <label>Entrez l' email <input id="emailPost" type="email" name="email" required></label>
+  </div>
+  <div class="box">
+    <label> Entrez la date de fin d'abonnement <input id="datePost" type="date" name="date" placeholder="jj/mm/aaaa" required> </label>
+  </div>
+  <div class="box">
+    <label> Entrez la date de naissance  <input id="datePostNaissance" type="date" name="date" placeholder="jj/mm/aaaa"> </label>
+  </div>
+  <div class="box">
+    <label>Entrez les creneaux <textarea id="creneauxPost" required></textarea> </label>
+  </div>
+
+  <div class="box">
+    <button class="action" id="submitPost">Ajouter l'adhérent</button>
+    <p id="catchErrorPost" style="color: red;"></p>
+  </div>
+</div>
+
+<div id="resultPost"></div>
+
+
+<footer>
+  <small>POWERED BY BILOUU &copy; 2026</small>
+</footer>
+
+</body>
+</html>

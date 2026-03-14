@@ -1,0 +1,129 @@
+/* ==========================================================================
+   1. VARIABLES GLOBALES & RESET
+   ========================================================================== */
+body {
+  background: #18181b; /* Fond sombre (Zinc 900) */
+  color: #e4dcdc; /* Texte contrasté gris clair */
+  font-family: 'Inter', sans-serif;
+  min-height: 100vh;
+  margin: 0;
+}
+
+/* ==========================================================================
+   2. LAYOUT (STRUCTURE)
+   ========================================================================== */
+#firstContainer {
+  margin-top: 40px;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  background-color: #27272a; /* Fond légèrement plus clair pour les cartes */
+  max-width: 500px;
+  margin: 0 auto 50px auto; /* Centrage horizontal et marge basse */
+  border-radius: 20px;
+  padding: 20px; /* Ajouté pour décoller le contenu des bords */
+  box-shadow: 0 0 8px rgba(225, 29, 72, 0.6); /* Lueur rose/rouge */
+  animation: apparitionFondu 2s ease-out;
+}
+
+/* Zones d'affichage des résultats (Grille flexible) */
+#results, #resultPut, #resultPost {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+
+#catchErrorGet, #catchErrorPost, #catchErrorPut{
+  color: red;
+}
+
+/* ==========================================================================
+   3. FORMULAIRES & INPUTS
+   ========================================================================== */
+label {
+  padding-right: 10px;
+}
+
+input, textarea {
+  background-color: #1A1A1D;
+  color: #e4dcdc;
+  border: 1px solid #444;
+  padding: 10px 15px;
+  border-radius: 20px;
+  outline: none;
+  margin-left: 10px;
+  transition: all 0.3s ease; /* Transition douce pour le focus */
+}
+
+/* État actif des champs de saisie */
+input:focus, textarea:focus {
+  background-color: #E11D48; /* Changement de couleur au focus */
+  box-shadow: 0 0 8px rgba(225, 29, 72, 0.6);
+  border-color: transparent;
+}
+
+div {
+  padding: 20px;
+  margin-bottom: 15px;
+}
+/* ==========================================================================
+   4. COMPOSANTS (CARTES MEMBRES & BOUTONS)
+   ========================================================================== */
+.user {
+  width: 300px;
+  background: #27272a;
+  border-radius: 30px;
+  text-align: center;
+  padding: 20px;
+  font-family: system-ui;
+  text-shadow: 2px 2px 4px black;
+  box-shadow: 0 0 8px rgba(225, 29, 72, 0.6);
+  animation: apparitionFondu 2s ease-out;
+}
+
+button {
+  border-radius: 30px;
+  border: none;
+  background-color: #E11D4899; /* Couleur primaire avec transparence */
+  color: #e4dcdc;
+  padding: 8px 15px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #3f3f46; /* Gris clair au survol */
+}
+
+/* ==========================================================================
+   5. ÉLÉMENTS TYPOGRAPHIQUES & FOOTER
+   ========================================================================== */
+p {
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+footer {
+  background-color: #E11D48;
+  text-align: center;
+  padding: 15px;
+  margin-top: 50px;
+}
+
+/* ==========================================================================
+   6. ANIMATIONS
+   ========================================================================== */
+@keyframes apparitionFondu {
+  0% {
+    opacity: 0; transform: translateY(10px);
+  } /* Petit effet de montée */
+  100% {
+    opacity: 1; transform: translateY(0);
+  }
+}
