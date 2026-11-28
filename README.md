@@ -21,13 +21,7 @@ J'ai conçu cette application pour répondre aux besoins réels d'une structure 
 - **Single Page Experience** : Utilisation de la `Fetch API` pour des échanges asynchrones sans rechargement de page.
 - **Interface & Design** : Du CSS pur avec **Flexbox** et des **Keyframes** pour une interface fluide et agréable à utiliser.
 
-## Prochaines Étapes (Work in Progress)
-Ce projet n'est que le début ! Je prévois déjà de l'améliorer avec des concepts plus avancés :
-- **Sécurisation de l'API** : Implémentation de **Spring Security** pour protéger les accès.
-- **Authentification** : Mise en place de rôles (Admin / Adhérent) et sécurisation par JWT.
-- **Relations Complexes** : Ajout de profils utilisateurs détaillés avec des relations `@OneToMany` et `@ManyToOne` (ex: un adhérent lié à plusieurs factures ou cours).
-- **Interface Utilisateur dédiée** : Création d'un espace membre personnalisé.
-
----
-**Bilouu83160.**
+## Prochaines Étapes 
+Projet réalisé dans le cadre de mon apprentissage de l'architecture client-serveur et des bases de données , avant ma spécialisation en administration
+systèmes et réseaux. (TSSR)
 *C'est mon premier projet back-end, n'hésitez pas à explorer le code et à me faire vos retours !*
